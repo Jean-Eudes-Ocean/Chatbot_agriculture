@@ -1,0 +1,26 @@
+﻿id;culture;maladie_ou_parasite;type;symptomes;causes;traitement;prevention;regions_concernees;gravite;periode_favorable
+1;Maïs;Spodoptera frugiperda (armées d'automne);Parasite;Feuilles déchiquetées, galeries dans l’épi;Ravageur importé;Insecticides homologués, biopesticides Bt ou neem, piégeage;Semis précoces, rotation, surveillance;Toutes régions;Élevée;Saison des pluies
+2;Maïs;Chilo partellus (perceur des tiges);Parasite;Tunnels dans tiges, fanage;Larves foreuses;Insecticides ciblés, biocontrôle;Détruire résidus, piégeage;Centre, Ouest;Moyenne;Saison chaude
+3;Maïs;Cercospora (tâches grises);Maladie;Taches grises ovales, dessèchement;Champignon fongique;Fongicides mancozèbe;Variétés résistantes, rotation;Centre;Moyenne;Humidité élevée
+4;Sorgho;Charbon (Sphacelotheca sorghi);Maladie;Épis noirs remplis de spores;Champignon;Traitement semences, fongicides;Destruction résidus, semis échelonnés;Est, Centre;Élevée;Saison humide
+5;Sorgho;Mouche du sorgho (Stenodiplosis sorghicola);Parasite;Panicules vides;Larves parasitaires;Pièges, variétés tolérantes;Semis groupés, labour profond;Nord, Centre-Est;Moyenne;Début des pluies
+6;Mil;Rouille (Puccinia spp.);Maladie;Taches orangées, perte de vigueur;Champignon;Fongicides soufrés, variétés résistantes;Rotation, éviter humidité excessive;Sahel, Centre-Nord;Moyenne;Humidité moyenne
+7;Mil;Pyrale (Coniesta ignefusalis);Parasite;Épis troués, grains avortés;Larves foreuses;Insecticides, neem;Enfouir résidus, variétés précoces;Sahel;Élevée;Début pluies
+8;Riz;Pyriculariose (Magnaporthe oryzae);Maladie;Taches brunes, épis vides;Champignon;Fongicides systémiques, variétés résistantes;Semences saines, éviter excès azote;Ouest, Sud-Ouest;Élevée;Humidité forte
+9;Riz;Oulema spp. (coléoptères défoliateurs);Parasite;Feuilles grignotées;Coléoptères;Insecticides, biopesticides;Maintien biodiversité, rotation;Ouest;Moyenne;Saison des pluies
+10;Coton;Ver rose (Pectinophora gossypiella);Parasite;Capsules percées, fibres détruites;Larves perceuses;Pièges à phéromone, insecticides bio;Ramassage capsules infestées;Ouest, Hauts-Bassins;Élevée;Floraison
+11;Coton;Anthracnose (Colletotrichum spp.);Maladie;Taches noires, pourrissement;Champignon;Fongicides cupriques;Rotation, destruction résidus;Ouest;Moyenne;Humidité
+12;Arachide;Aflatoxines (Aspergillus flavus);Maladie post-récolte;Grains moisis, toxiques;Humidité, stockage inadéquat;Tri, traitement avant stockage;Séchage rapide, stockage hermétique;Sud, Est;Élevée;Séchage et stockage
+13;Arachide;Thrips;Parasite;Feuilles argentées, nanisme;Thrips;Insecticide neem;Désherbage, piégeage;Centre-Est;Moyenne;Temps chaud
+14;Niébé;Pucerons (Aphis craccivora);Parasite;Feuilles collantes, déformation;Insectes suceurs;Biopesticides, savon noir;Rotation, élimination adventices;Toutes régions;Moyenne;Saison chaude
+15;Tomate;Mildiou (Phytophthora infestans);Maladie;Taches huileuses, pourriture fruits;Champignon;Fongicides cuivreux, éclaircissage;Espacement, éviter humidité élevée;Cascades, Ouest;Élevée;Humidité forte
+16;Tomate;Aleurodes (mouches blanches);Parasite;Feuilles jaunies, miellat, fumagine;Insectes aleurodes;Biopesticides neem, filets;Hygiène parcelle, filets anti-insectes;Centre, Ouest;Moyenne;Temps sec
+17;Oignon;Fusariose (Fusarium oxysporum);Maladie;Pourriture bulbe, jaunissement;Champignon;Fongicides, rotation;Semences saines, drainage;Nord;Élevée;Humidité
+18;Oignon;Thrips tabaci;Parasite;Taches argentées, réduction croissance;Thrips;Biopesticides, pièges bleus;Récolte rapide, rotation;Sahel;Moyenne;Temps chaud sec
+19;Légumes divers;Fonte des semis (Pythium, Rhizoctonia);Maladie;Plantules tombent, pourrissement collet;Champignons du sol;Désinfection semences, fongicides;Éviter excès eau, substrat sain;Toutes régions;Élevée;Semis humide
+20;Haricot;Bruches (Bruchus spp.);Parasite;Grains perforés en stockage;Insectes bruches;Fumigation, sachets PICS;Séchage <12%, stockage hermétique;Centre, Est;Élevée;Stockage
+21;Maïs;Charançon (Sitophilus zeamais);Parasite;Grains creusés en stockage;Charançon;Insecticides, sachets hermétiques;Séchage, tri;Toutes régions;Élevée;Stockage
+22;Mil;Sauterelles (Oedaleus senegalensis);Parasite;Défoliation massive;Sauterelles;Piégeage, barrières;Bandes anti-migratoires;Sahel, Nord;Élevée;Saison sèche
+23;Soja;Fongoses diverses;Maladie;Flétrissement, taches foliaires;Champignons;Fongicides, traitement semences;Rotation, drainage;Centre-Ouest;Moyenne;Humidité
+24;Patate douce;Pourriture racinaire;Maladie;Tubercules pourris;Sol humide, pathogènes;Élimination plants, fongicides;Rotation, plants sains;Sud-Ouest;Moyenne;Saison humide
+25;Sésame;Helicoverpa spp. (ver des capsules);Parasite;Capsules percées, pertes graines;Lépidoptères;Insecticides, piégeage;Semis précoces, biocontrôle;Centre-Sud;Élevée;Floraison

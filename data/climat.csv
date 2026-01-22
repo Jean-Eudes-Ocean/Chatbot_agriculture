@@ -1,0 +1,13 @@
+﻿id;region;temperature_moyenne;pluviometrie_annuelle;humidite_moyenne;saison_pluie;saison_seche;risques_meteo_principaux;conseils_agricoles_generaux;stress_hydrique;risque_maladies_fongiques
+1;Hauts-Bassins;27°C;1000-1200 mm;65%;Mai-Octobre;Novembre-Avril;"Fortes pluies; vents violents";"Planter maïs et riz en juin; éviter excès d'engrais avant fortes pluies";Moyen;Élevé
+2;Boucle du Mouhoun;28°C;900-1100 mm;60%;Mai-Octobre;Novembre-Avril;"Inondations; stagnation d’eau";"Utiliser variétés tolérantes à l’humidité (riz pluvial)";Faible;Élevé
+3;Centre-Ouest;29°C;800-1000 mm;55%;Mai-Septembre;Octobre-Avril;"Orages soudains; ruissellements";"Installer drainage pour maïs et igname";Moyen;Moyen
+4;Centre;30°C;700-900 mm;50%;Juin-Septembre;Octobre-Mai;"Sécheresses ponctuelles";"Semer tôt (début juin) pour réduire stress hydrique";Élevé;Faible
+5;Centre-Nord;31°C;600-800 mm;45%;Juin-Septembre;Octobre-Mai;"Manque d’eau; vents secs";"Privilégier mil et sorgho précoces; paillage recommandé";Élevé;Faible
+6;Centre-Est;29°C;850-950 mm;55%;Mai-Octobre;Novembre-Avril;"Périodes sèches intra-saison";"Cultures résistantes : niébé, arachide; paillage conseillé";Moyen;Moyen
+7;Est;28°C;950-1100 mm;60%;Mai-Octobre;Novembre-Avril;"Criquets; pluies intenses";"Planter mil et niébé; surveiller ravageurs";Moyen;Moyen
+8;Plateau Central;30°C;800 mm;50%;Juin-Septembre;Octobre-Mai;"Sécheresse";"Compost + cultures tolérantes (sorgho; niébé)";Élevé;Faible
+9;Sahel;33°C;400-600 mm;30%;Juillet-Septembre;Octobre-Juin;"Sécheresse extrême";"Zaï; paillage; diguettes pour conserver l’eau";Très Élevé;Faible
+10;Sud-Ouest;26°C;1200-1500 mm;70%;Avril-Octobre;Novembre-Mars;"Humidité forte";"Espacement accru des plants pour réduire moisissure";Faible;Très Élevé
+11;Ouest;27°C;1100-1300 mm;68%;Mai-Octobre;Novembre-Avril;"Brume persistante; humidité élevée";"Rotation culturale; surveillance maladies fongiques";Faible;Élevé
+12;Sud;26°C;1300-1600 mm;75%;Avril-Octobre;Novembre-Mars;"Mildiou; maladies fongiques";"Aération du champ; éviter excès d’arrosage";Faible;Très Élevé

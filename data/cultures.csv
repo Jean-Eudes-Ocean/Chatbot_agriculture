@@ -1,0 +1,31 @@
+﻿Id;Culture;Periode_plantation;Periode_recolte;Type_sol;Rendement_moyen_kg_ha;Irrigation;Sensibilite;Conseils;Besoins_eau;Sols_recommandes
+1;Maïs;Juin - Août;Septembre - Novembre;Sol limoneux;2500;Moyenne;Sensibilité à la sécheresse;Utiliser des semences résistantes et pratiquer le paillage.;Arrosage 2-3 fois/semaine en saison sèche;Sol limoneux, sol sablo-limoneux
+2;Riz;Juin - Septembre;Novembre - Janvier;Sol argileux humide;4000;Forte;Dépendance à l’eau;Assurer une bonne irrigation et désherber tôt.;Arrosage quotidien ou submersion;Sol argileux humide
+3;Sorgho;Mai - Juillet;Octobre - Décembre;Sol sablo-argileux;1800;Faible;Résistant à la sécheresse;Choisir des variétés précoces en zones sèches.;Arrosage minimal, 1 fois/semaine;Sol sablo-argileux, sol ferrugineux
+4;Mil;Mai - Juin;Septembre - Octobre;Sol sablonneux;1500;Faible;Très résistant à la sécheresse;Labourer profondément et semer avant les premières pluies.;Arrosage rare;Sol sablonneux pauvre
+5;Coton;Juin - Juillet;Novembre - Décembre;Sol limono-argileux;1300;Moyenne;Sensibilité aux chenilles;Apporter de la potasse et surveiller les ravageurs.;Arrosage modéré 2 fois/semaine;Sol limono-argileux
+6;Arachide;Juin - Août;Octobre - Décembre;Sol sablo-limoneux;1600;Faible;Sensibilité aux excès d’eau;Éviter l’humidité excessive et désherber souvent.;Arrosage léger 1-2 fois/semaine;Sol sablo-limoneux
+7;Niébé;Juin - Août;Septembre - Novembre;Sol sablonneux;1200;Faible;Attaques de bruches;Alterner avec le mil pour limiter les parasites.;Arrosage faible 1 fois/semaine;Sol sablonneux, sol léger
+8;Sésame;Juin - Juillet;Septembre - Octobre;Sol sablonneux bien drainé;900;Faible;Sensibilité aux pluies fortes;Éviter les périodes très pluvieuses.;Arrosage 1 fois/semaine;Sol sablonneux drainé
+9;Soja;Juin - Août;Octobre - Décembre;Sol argilo-limoneux;2000;Moyenne;Sensibilité à l’humidité;Inoculer les semences (Rhizobium).;Arrosage régulier 2 fois/semaine;Sol argilo-limoneux
+10;Manioc;Mars - Juin;12 mois après plantation;Sol léger et bien drainé;25000;Faible;Sensibilité à l’eau stagnante;Éviter les zones inondables.;Arrosage très faible;Sol léger bien drainé
+11;Patate douce;Avril - Juin;Août - Septembre;Sol sablo-limoneux;18000;Moyenne;Sensibilité au froid;Planter sur buttes pour un bon drainage.;Arrosage 2 fois/semaine;Sol sablo-limoneux meuble
+12;Oignon;Novembre - Janvier;Février - Avril;Sol limoneux;25000;Moyenne;Sensibilité à la mouche de l’oignon;Irrigation fréquente et traitements adaptés.;Arrosage 3 fois/semaine;Sol limoneux
+13;Tomate;Octobre - Décembre;Janvier - Mars;Sol riche bien drainé;20000;Moyenne;Sensibilité aux maladies foliaires;Utiliser des tuteurs et surveiller les pucerons.;Arrosage 3-4 fois/semaine;Sol riche et drainé
+14;Gombo;Juin - Août;Août - Octobre;Sol sablo-argileux;8000;Faible;Tolérance chaleur;Récolter régulièrement pour stimuler la production.;Arrosage moyen 2 fois/semaine;Sol sablo-argileux
+15;Chou;Novembre - Janvier;Février - Avril;Sol fertile humide;30000;Forte;Sensibilité aux maladies cryptogamiques;Bien espacer les plants.;Arrosage quotidien léger;Sol fertile humide
+16;Carotte;Novembre - Février;Mars - Mai;Sol sablonneux profond;25000;Moyenne;Sensibilité au sol compact;Arroser régulièrement.;Arrosage 2-3 fois/semaine;Sol sablonneux profond
+17;Poivron;Novembre - Février;Mars - May;Sol limoneux fertile;12000;Moyenne;Sensibilité chaleur;Ajouter du compost avant plantation.;Arrosage 2-3 fois/semaine;Sol limoneux fertile
+18;Aubergine;Juin - Août;Août - Octobre;Sol limono-argileux;15000;Moyenne;Sensibilité flétrissure;Surveiller la flétrissure bactérienne.;Arrosage 2-3 fois/semaine;Sol limono-argileux
+19;Pastèque;Avril - Juin;Juin - Août;Sol sablonneux;20000;Moyenne;Sensibilité excès d’eau;Arroser modérément.;Arrosage modéré;Sol sablonneux
+20;Melon;Avril - Juin;Juin - Août;Sol sablo-limoneux;18000;Moyenne;Sensibilité maladies;Assurer une bonne pollinisation.;Arrosage modéré 2 fois/semaine;Sol sablo-limoneux
+21;Piment;Novembre - Février;Mars - Mai;Sol riche organique;10000;Moyenne;Sensibilité acariens;Compost et lutte contre acariens.;Arrosage 2 fois/semaine;Sol riche organique
+22;Banane plantain;Toute l’année;9-12 mois après plantation;Sol argileux;25000;Forte;Sensibilité inondation;Éviter zones inondables.;Arrosage fréquent;Sol argileux fertile
+23;Papaye;Avril - Juin;Toute l’année (après 8 mois);Sol léger profond;30000;Moyenne;Sensibilité vent;Compost tous les 3 mois.;Arrosage régulier 2 fois/semaine;Sol léger profond
+24;Manguier;Mai - Juillet;Décembre - Mars;Sol sablo-argileux;8000;Faible;Sensibilité sécheresse prolongée;Tailler après récolte.;Arrosage faible;Sol sablo-argileux
+25;Anacardier;May - Juin;Décembre - Février;Sol sablonneux;1500;Faible;Sensibilité termites;Lutte contre insectes et entretien sol.;Arrosage minimal;Sol sablonneux
+26;Goyavier;Avril - Juin;Toute l’année;Sol bien drainé;20000;Moyenne;Sensibilité humidité;Arroser et tailler régulièrement.;Arrosage régulier;Sol bien drainé fertile
+27;Citronnier;Avril - Juin;Toute l’année;Sol sablo-limoneux;15000;Moyenne;Sensibilité pucerons;Apporter du compost et surveiller ravageurs.;Arrosage 2 fois/semaine;Sol sablo-limoneux
+28;Canne à sucre;Juin - Septembre;10-12 mois après plantation;Sol argilo-limoneux;50000;Forte;Dépendance irrigation;Irrigation régulière.;Arrosage quotidien;Sol argilo-limoneux
+29;Pois de terre;Juin - Août;Septembre - Novembre;Sol sablonneux;1200;Faible;Sensibilité humidité;Récolter dès brunissement.;Arrosage léger;Sol sablonneux
+30;Igname;Avril - Juin;Octobre - Décembre;Sol profond fertile;15000;Moyenne;Sensibilité sols lourds;Planter sur buttes et sarcler souvent.;Arrosage modéré;Sol profond fertile

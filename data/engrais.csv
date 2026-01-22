@@ -1,0 +1,21 @@
+﻿Id;Culture;Type_engrais;NPK;Dosage_kg_ha;Moment_application;Frequence;Conseils
+1;Maïs;Engrais minéral NPK;15-15-15;200;Avant semis + reprise à 30 jours;2 fois;Améliore la vigueur et le rendement du maïs.
+2;Maïs;Urée;46-0-0;80;A la levée des plants;1 fois;Favorise la croissance végétative.
+3;Riz;Engrais NPK;17-17-17;250;Avant repiquage;1 fois;Assure un bon démarrage des plants.
+4;Riz;Urée;46-0-0;100;Au tallage;1 fois;Stimule le tallage et augmente le rendement.
+5;Sorgho;NPK équilibré;14-23-14;150;Avant semis;1 fois;Convient bien aux sols pauvres et améliore la floraison.
+6;Sorgho;Compost organique;—;3000;Préparation du sol;1 fois;Améliore la structure du sol et retient l’humidité.
+7;Niébé;NPK faible azote;10-20-10;100;Avant semis;1 fois;Évite l’excès d’azote qui favorise les feuilles au détriment des gousses.
+8;Niébé;Compost;—;2500;Préparation du sol;1 fois;Améliore la fertilité des sols légers.
+9;Coton;NPK coton;14-18-18;200;Avant la levée;1 fois;Favorise un bon démarrage et renforce la tige.
+10;Coton;Urée;46-0-0;50;Début floraison;1 fois;Stimule la production des capsules.
+11;Arachide;Phosphate;0-20-10;120;Avant semis;1 fois;Améliore la nodulation et la formation des gousses.
+12;Arachide;Compost;—;2000;Préparation du sol;1 fois;Enrichit les sols sablonneux.
+13;Mil;NPK adapté sols pauvres;12-20-18;100;Avant semis;1 fois;Améliore le rendement dans les zones sèches.
+14;Mil;Fumure organique;—;3000;Préparation du sol;1 fois;Augmente la rétention d’eau et la fertilité.
+15;Tomate;NPK spécial légumes;—;250;Avant repiquage;1 fois;Favorise la fructification.
+16;Tomate;Engrais potassique;0-0-50;80;Premier bouquet floral;1 fois;Augmente la taille et la qualité des fruits.
+17;Oignon;NPK riche phosphore;10-20-10;150;Avant repiquage;1 fois;Favorise le développement du bulbe.
+18;Oignon;Urée;46-0-0;40;20 jours après repiquage;1 fois;Encourage la croissance des feuilles.
+19;Piment;NPK légumes;—;200;Avant repiquage;1 fois;Améliore la floraison et la fructification.
+20;Piment;Compost;—;2500;Préparation du sol;1 fois;Renforce la fertilité et retient l’humidité.

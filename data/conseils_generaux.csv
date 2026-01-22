@@ -1,0 +1,31 @@
+﻿id;theme;sous_theme;conseil
+1;Sol;Préparation;Labourer tôt pour profiter de l'humidité résiduelle du sol après les premières pluies
+2;Sol;Fertilité;Ajouter du compost ou fumier bien décomposé pour améliorer la structure du sol
+3;Sol;Érosion;Installer des cordons pierreux pour limiter le ruissellement et retenir l'eau
+4;Eau;Irrigation;Privilégier le goutte-à-goutte pour économiser l’eau en saison sèche
+5;Eau;Rétention;Utiliser la technique du zaï pour retenir l’eau dans les zones sèches
+6;Semences;Choix;Utiliser des variétés précoces dans les zones à faible pluviométrie
+7;Semences;Conservation;Stocker les semences dans des sacs hermétiques pour éviter les insectes
+8;Cultures;Maïs;Planter en lignes espacées pour faciliter la circulation d’air et éviter les maladies
+9;Cultures;Riz;Choisir des variétés tolérantes à l’humidité dans les zones inondables
+10;Cultures;Mil;Semer juste après les premières pluies pour garantir une bonne germination
+11;Cultures;Sorgho;Privilégier les variétés résistantes à la sécheresse pour le Centre-Nord et Sahel
+12;Ravageurs;Insectes;"Surveiller l’apparition de chenilles légionnaires; utiliser traitement bio (neem)"
+13;Ravageurs;Criquets;Installer des pièges lumineaux et surveiller les périodes d’invasion dans l’Est
+14;Maladies;Fongiques;Éviter l’excès d’arrosage et espacer les plants dans les zones humides
+15;Maladies;Viroses;Détruire les plants infectés et désherber autour des cultures sensibles
+16;Climat;Saison_pluie;Planifier les semis de cultures majeures (maïs, riz, mil) en début de saison
+17;Climat;Saison_seche;Pratiquer le paillage pour conserver l’humidité du sol
+18;Climat;Chaleur;Installer des brise-vent pour protéger les cultures contre la chaleur et le vent sec
+19;Récolte;Stockage;Sécher correctement les grains avant stockage pour éviter les moisissures
+20;Récolte;Conservation;Stocker dans des greniers ventilés ou sacs PICS pour éviter ravageurs
+21;Élevage;Alimentation;Planifier des réserves de fourrage avant la saison sèche
+22;Élevage;Santé;Vacciner régulièrement et nettoyer les abris pour éviter maladies
+23;Agroécologie;Rotation;Pratiquer une rotation maïs → légumineuse pour enrichir naturellement le sol
+24;Agroécologie;Associations;Associer mil + niébé pour réduire les attaques de ravageurs
+25;Marché;Vente;Vendre juste après récolte si les prix sont élevés ou stocker si baisse temporaire
+26;Gestion;Planification;Suivre les prévisions météo pour choisir la date idéale de semis
+27;Gestion;Budget;Limiter les engrais chimiques et privilégier les alternatives organiques
+28;Innovation;Techniques_modernes;Utiliser des applications de météo agricole pour anticiper les risques
+29;Innovation;Conservation_eau;Installer des bassins de collecte d’eau de pluie pour l’irrigation
+30;Sécurité;Produits_phytos;Toujours porter des gants et masque lors de l'application de pesticides

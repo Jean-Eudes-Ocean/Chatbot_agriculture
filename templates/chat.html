@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FarmerBot 🌾</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="chat-container">
+    <div class="header">
+      <div class="header-content">
+        <span>🌾 FarmerBot</span>
+        <div class="header-buttons">
+          <button class="new-discussion-btn" id="newDiscussionBtn" title="Nouvelle discussion">+</button>
+          <button class="history-btn" id="historyBtn" title="Historique">📜</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panneau d'historique (caché par défaut) -->
+    <div class="history-panel" id="historyPanel">
+      <div class="history-header">
+        <h3>📜 Historique des conversations</h3>
+        <button class="close-btn" id="closeHistoryBtn">✕</button>
+      </div>
+      <div class="history-content" id="historyContent">
+        <p class="loading">Chargement...</p>
+      </div>
+    </div>
+
+    <div class="messages" id="messages">
+      <div class="message bot welcome">
+        <div class="message-content">
+          <strong>Bonjour 👋 !</strong> Je suis FarmerBot.<br>
+          Posez-moi vos questions sur les <b>cultures</b>, le <b>sol</b> ou la <b>météo</b> 🌱
+        </div>
+      </div>
+    </div>
+
+    <!-- Suggestions de questions -->
+    <div class="suggestions-container" id="suggestionsContainer">
+      <div class="suggestions-label">💡 Suggestions :</div>
+      <div class="suggestions" id="suggestions">
+        <!-- Les suggestions seront chargées dynamiquement -->
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="Écrivez votre question ici...">
+      <button id="sendBtn">➤</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>
